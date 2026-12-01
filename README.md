@@ -1,13 +1,17 @@
-# CHEM 105a video study course
+# CHEM 105a video study course — Molecule check logo
+
+**Selected logo: Molecule check.** Purple rounded hexagon with three connected teal circles and a gold checkmark at the lower right. This is the exact design shown in the user’s screenshot. The header, browser favicon, and touch icon all use this design.
 
 ## Publish with GitHub Pages
 
 1. Extract this ZIP.
-2. Upload `index.html`, `README.md`, and `VIDEO_MAP.md` directly into your repository root. Replace the previous root `index.html`; do not upload the ZIP or a containing folder.
+2. Upload all seven extracted files directly into your repository root: `index.html`, `logo.png`, `favicon.png`, `favicon.ico`, `apple-touch-icon.png`, `README.md`, and `VIDEO_MAP.md`. Replace the previous root `index.html`; do not upload the ZIP or a containing folder.
 3. In **Settings → Pages**, select **Deploy from a branch**, choose your publishing branch (usually `main`), choose **/(root)**, and save.
 4. Open the published site address shown in Pages after deployment completes.
 
 No installation, backend, build step, or API key is required. Use the hosted HTTP/HTTPS site for reliable YouTube embedding; opening the HTML as a local `file://` can cause YouTube identity/referrer errors. Each video has an Open on YouTube fallback. Video playback needs internet access.
+
+The molecule-check logo appears in the site header and browser tab. The HTML also embeds the header and PNG icons, so the standalone study file remains self-contained. The separate image files are included for reuse and browser compatibility.
 
 ## Learning flow
 
