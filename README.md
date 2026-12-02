@@ -15,11 +15,13 @@ The molecule-check logo appears in the site header and browser tab. The HTML als
 
 ## Learning flow
 
-Nine experiments follow the current lab manual. Each has a short prerequisite check, video lessons, a graded practice quiz after each subtopic, manual notes, and a 12-question experiment test. The course also includes shared lab-technique lessons and a 30-question cumulative test. Experiment 7 has two manual-based reading lessons because no matching video was supplied.
+The main course path begins with Lab techniques, then continues to Experiments 1–9 in current-manual order. Each has a short prerequisite check, video lessons, a graded practice quiz after each subtopic, manual notes, and a 12-question experiment test. The Lab techniques test leads to Experiment 1, and the course ends with a 30-question cumulative test. Experiment 7 has two manual-based reading lessons because no matching video was supplied.
 
 Practice gives immediate explanations. Tests hold feedback until submission. Videos save their position; progress and answers stay in the browser. Previous study-tool storage is retained, and prior prerequisite-check results and recorded question history are carried over where IDs match.
 
-The course overview is a connected path through all nine experiments to the final course challenge. Purple highlights videos, gold marks practice, and green identifies completed checkpoints. “Up next” marks the next unfinished activity. All experiments remain available at any time.
+The course overview is a connected path from Lab techniques through all nine experiments to the final course challenge. Purple highlights videos, gold marks practice, and green identifies completed checkpoints. “Up next” marks the next unfinished activity. All experiments remain available at any time.
+
+Each experiment has a separate **Recall the experiment** section directly below its test. Questions stay visible while each answer is hidden until opened. Manual notes contain the background and procedure; the experiment recall list has moved to the overview.
 
 ## In-video recall breaks
 
